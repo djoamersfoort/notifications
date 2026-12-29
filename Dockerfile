@@ -1,6 +1,6 @@
-FROM python:3.12-slim
+FROM python:3.14-slim
 
-COPY app/requirements.txt /tmp/requirements.txt
+COPY requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt
 
 RUN useradd -m -U -d /app notifications
